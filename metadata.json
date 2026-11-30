@@ -1,0 +1,5 @@
+{
+  "name": "HealthBridge AI",
+  "description": "An AI-powered healthcare platform for symptom analysis, medical image diagnostics, and specialist matching, connecting patients with expert care from diverse hospitals.",
+  "requestFramePermissions": ["camera"]
+}
